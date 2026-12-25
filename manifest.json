@@ -1,0 +1,91 @@
+{
+  "problem": "PC-12231",
+  "repo": "xiaohuang-6/pc-12231-longitudinal-intermittency-dns",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7842,
+      "sha256": "94b0dd11cc26823fdd57f7ada8779fd90f6f35c10948c3440a6261bdcafc6698"
+    },
+    {
+      "path": "check_output.txt",
+      "bytes": 4738,
+      "sha256": "f99e6a79941b43dd4e4833fbd6daa24e25daede7863e3e2b9330942971328e16"
+    },
+    {
+      "path": "log.md",
+      "bytes": 2550,
+      "sha256": "298730e955e2cf906294d6b70679d22e7359b7178f37bf322b3a876492e3ff2c"
+    },
+    {
+      "path": "proof.md",
+      "bytes": 20989,
+      "sha256": "9bd15aff910b503d011123c52d535f7413ffa35e062bd7f1389cfd56eff1e451"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 127328,
+      "sha256": "508e401ae0c5e59a14a611820a2d61c7c25e77fdbd25d1a5defe7e409b4bdd51"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 34586,
+      "sha256": "02854549dc33cc7bd9536ac030094c7050e175671d1d94ea78d324dc94f4cef0"
+    },
+    {
+      "path": "verify.sh",
+      "bytes": 74,
+      "sha256": "1c79bfc628993e304d5470bcd2b63902cc9afad659c7eca73a536c0108ff3c14"
+    },
+    {
+      "path": "data/diff_and_conv.json.gz",
+      "bytes": 35256,
+      "sha256": "0ba5112dc6310f3ca418061c0497dde0b9ba499fcef053084fa8db6fa87f9df1"
+    },
+    {
+      "path": "data/euler_c0_n64_rep0.json.gz",
+      "bytes": 45875,
+      "sha256": "683bce605fc3a138a8f48d14938f6e1f97e840587ae2c40c4ff0c788c0ebeb01"
+    },
+    {
+      "path": "data/fixed_c0_n64.json.gz",
+      "bytes": 180508,
+      "sha256": "9c6968c901db5a75373a95be53cdbfdfb7f66e16cc52fb8d8fdd0e4c7951c3f9"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 1460,
+      "sha256": "3215ee5c7b495906005570f6b8f3a03cf16995c31fb6f9846412d3c99098a4dd"
+    },
+    {
+      "path": "data/orig_results_0.json.gz",
+      "bytes": 4032116,
+      "sha256": "73eef899a8554a7de8fc3475da575d855aeeabecf1f062bfc0e29cf39ffced10"
+    },
+    {
+      "path": "data/orig_results_1.json.gz",
+      "bytes": 3986928,
+      "sha256": "b20ea4442397f0f06d629a441e012f0553c3a33470628b84a13870c35ee34284"
+    },
+    {
+      "path": "data/orig_results_2.json.gz",
+      "bytes": 4018769,
+      "sha256": "a4e8d3e910f1a3e9d4804191e91b56c3ce82683dbbc74cf6a3f80ff26d0d340a"
+    },
+    {
+      "path": "data/orig_results_3.json.gz",
+      "bytes": 3986486,
+      "sha256": "3f59b5c332daab920d01a7f04612749f532e0ff615cdc19e9461f8189f4a6569"
+    },
+    {
+      "path": "data/solve.cpp.gz",
+      "bytes": 5984,
+      "sha256": "26a56ec0ee2bee63b8d32e7dcc71cf206172f0381367023a1b6228d76584fb42"
+    },
+    {
+      "path": "data/solve_fixed.cpp.gz",
+      "bytes": 5024,
+      "sha256": "93d0f3e55c54dc93255876f822b04949f0cd87f727a094bf8b2794bb237baf75"
+    }
+  ]
+}

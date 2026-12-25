@@ -1,0 +1,50 @@
+{
+  "problem": "PC-12231",
+  "files": [
+    {
+      "name": "diff_and_conv.json.gz",
+      "bytes": 35256,
+      "sha256": "0ba5112dc6310f3ca418061c0497dde0b9ba499fcef053084fa8db6fa87f9df1"
+    },
+    {
+      "name": "euler_c0_n64_rep0.json.gz",
+      "bytes": 45875,
+      "sha256": "683bce605fc3a138a8f48d14938f6e1f97e840587ae2c40c4ff0c788c0ebeb01"
+    },
+    {
+      "name": "fixed_c0_n64.json.gz",
+      "bytes": 180508,
+      "sha256": "9c6968c901db5a75373a95be53cdbfdfb7f66e16cc52fb8d8fdd0e4c7951c3f9"
+    },
+    {
+      "name": "orig_results_0.json.gz",
+      "bytes": 4032116,
+      "sha256": "73eef899a8554a7de8fc3475da575d855aeeabecf1f062bfc0e29cf39ffced10"
+    },
+    {
+      "name": "orig_results_1.json.gz",
+      "bytes": 3986928,
+      "sha256": "b20ea4442397f0f06d629a441e012f0553c3a33470628b84a13870c35ee34284"
+    },
+    {
+      "name": "orig_results_2.json.gz",
+      "bytes": 4018769,
+      "sha256": "a4e8d3e910f1a3e9d4804191e91b56c3ce82683dbbc74cf6a3f80ff26d0d340a"
+    },
+    {
+      "name": "orig_results_3.json.gz",
+      "bytes": 3986486,
+      "sha256": "3f59b5c332daab920d01a7f04612749f532e0ff615cdc19e9461f8189f4a6569"
+    },
+    {
+      "name": "solve.cpp.gz",
+      "bytes": 5984,
+      "sha256": "26a56ec0ee2bee63b8d32e7dcc71cf206172f0381367023a1b6228d76584fb42"
+    },
+    {
+      "name": "solve_fixed.cpp.gz",
+      "bytes": 5024,
+      "sha256": "93d0f3e55c54dc93255876f822b04949f0cd87f727a094bf8b2794bb237baf75"
+    }
+  ]
+}

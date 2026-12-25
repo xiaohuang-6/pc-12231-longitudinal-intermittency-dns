@@ -1,0 +1,53 @@
+PC-12231 PARTIAL-RESULT VERIFICATION REPORT
+========================================================================
+data/manifest.json: OK (9 files, SHA-256 verified)
+solve.cpp SHA-256:  098afe8ab631060429218c6ac3f72334049adcb5c4e5c5eba13a129b857e1698 (shared fam00 w/ PC-10640 #7319)
+Original ensemble:  512/512 completed, failed=0, truncated=0
+Invariants:         max_div=1.774e-15, max|S1|=6.422e-17, max_budget_id_err=5.042e-08
+Euler budget audit: max|budget_error|=1.4508e-02, max_rel=1.4320e-03
+Resolution tiers:   resolved=4 groups (128 runs), borderline=4 (128), under_resolved=8 (256)
+
+Group   | tier           | kmax/keta | tail_k2E | Re_lam |  Skew  |   F4   |    F10  | KH(d1) | KH(d2) | -S3/er_pk
+------------------------------------------------------------------------------------------------------------
+(0,72)  | resolved       |     1.402 |  0.00513 |  24.56 | -0.4843 |  3.800 |    9527 | 1.0161 | 0.9882 |    0.3211
+(0,96)  | resolved       |     1.894 |  0.00042 |  24.58 | -0.4877 |  3.811 |    9663 | 1.0144 | 0.9973 |    0.3244
+(1,72)  | borderline     |     1.016 |  0.03654 |  33.99 | -0.4837 |  3.967 |   12561 | 1.0108 | 0.9760 |    0.4079
+(1,96)  | resolved       |     1.370 |  0.00629 |  33.96 | -0.4961 |  4.033 |   16819 | 1.0112 | 0.9887 |    0.4114
+(2,72)  | under_resolved |     0.736 |  0.15306 |  45.30 | -0.4601 |  4.042 |   15006 | 1.0149 | 0.9710 |    0.4893
+(2,96)  | borderline     |     0.993 |  0.04274 |  45.05 | -0.4864 |  4.205 |   22431 | 1.0088 | 0.9783 |    0.4884
+(3,72)  | under_resolved |     0.533 |  0.45863 |  58.39 | -0.4093 |  3.996 |   13201 | 1.0303 | 0.9733 |    0.5642
+(3,96)  | under_resolved |     0.719 |  0.17054 |  58.24 | -0.4606 |  4.265 |   22622 | 1.0142 | 0.9747 |    0.5586
+(4,72)  | borderline     |     0.994 |  0.04085 |  34.72 | -0.4838 |  3.982 |   13037 | 1.0119 | 0.9767 |    0.4146
+(4,96)  | resolved       |     1.340 |  0.00734 |  34.85 | -0.4965 |  4.072 |   17904 | 1.0127 | 0.9899 |    0.4181
+(5,72)  | under_resolved |     0.720 |  0.16766 |  46.19 | -0.4577 |  4.057 |   15064 | 1.0143 | 0.9695 |    0.4947
+(5,96)  | borderline     |     0.969 |  0.04855 |  46.40 | -0.4858 |  4.218 |   21954 | 1.0095 | 0.9789 |    0.4949
+(6,72)  | under_resolved |     0.521 |  0.48965 |  59.70 | -0.4053 |  3.997 |   13266 | 1.0327 | 0.9755 |    0.5721
+(6,96)  | under_resolved |     0.703 |  0.18350 |  59.89 | -0.4557 |  4.264 |   23082 | 1.0134 | 0.9724 |    0.5581
+(7,72)  | under_resolved |     0.378 |  0.99685 |  75.34 | -0.3232 |  3.815 |    9827 | 1.0717 | 0.9965 |    0.6332
+(7,96)  | under_resolved |     0.508 |  0.52909 |  76.09 | -0.3994 |  4.159 |   18705 | 1.0332 | 0.9777 |    0.6176
+
+RK3 dissipation-integral fix (solve_fixed.cpp.gz):
+  n=24 diff: orig vs eul |dEk|=5.00e-10, |dBud|=1.00e-14, improvement=42.1x
+  n=32 maxdt=0.025  : Euler=5.7985e-04 (  -   ), RK3=1.3871e-05 (  -   ), imp=41.8x
+  n=32 maxdt=0.0125 : Euler=2.7868e-04 (2.081x), RK3=1.8620e-06 (7.450x), imp=149.7x
+  n=32 maxdt=0.00625: Euler=1.1082e-04 (2.515x), RK3=1.8417e-07 (10.110x), imp=601.7x
+  n=64 T=19 rep=0: Euler max|bud|=2.8515e-03, RK3 max|bud|=6.8500e-05, imp=41.6x
+  n=64 4-rep invariants: herm=0.00e+00, div=4.04e-16, parseval_ke=5.03e-14, parseval_eps=5.03e-14, even_parity=0.00e+00
+
+ESS local scaling zeta_p/zeta_2 (d=2->3, resolved n=96 vs K41 & SL94):
+  p= 4: (0,96)=1.9718+/-0.0002  (1,96)=1.9517+/-0.0003  (4,96)=1.9494+/-0.0003  | K41=2.000  SL94=1.839
+  p= 6: (0,96)=2.9101+/-0.0008  (1,96)=2.8482+/-0.0011  (4,96)=2.8414+/-0.0012  | K41=3.000  SL94=2.555
+  p= 8: (0,96)=3.8200+/-0.0023  (1,96)=3.6949+/-0.0044  (4,96)=3.6823+/-0.0044  | K41=4.000  SL94=3.176
+  p=10: (0,96)=4.7080+/-0.0053  (1,96)=4.4973+/-0.0145  (4,96)=4.4790+/-0.0131  | K41=5.000  SL94=3.727
+
+Fail-closed tamper tests: 8/8 REJECTED
+  [PASS] T1_budget_identity_tamper -> Budget identity mismatch: 1.000e-03
+  [PASS] T2_divergence_tamper -> Divergence exceeded bound: 1.000e-10
+  [PASS] T3_S1_translation_tamper -> Translational invariance violated: |S1|=1.000e-08
+  [PASS] T4_cauchy_schwarz_F4_tamper -> Cauchy-Schwarz violated: F4=0.5000 < 1
+  [PASS] T5_karman_howarth_tamper -> KH d=1 out of range for (0, 96): -1.01441
+  [PASS] T6_even_moment_parity_tamper -> Even moment parity failed p=4 d=1: rel=9.901e-03
+  [PASS] T7_rk3_convergence_tamper -> RK3 improvement below expected threshold: [{'maxdt': 0.025, 'euler_budget_err': 0.0005798451716, 'rk3_budget_e
+  [PASS] T8_manifest_sha256_tamper -> SHA-256 mismatch for diff_and_conv.json.gz: 0ba5112dc6310f3ca418061c0497dde0b9ba499fcef053084fa8db6fa87f9df1 !
+
+{"claim": "partial result", "problem": "PC-12231", "resolved_groups": 4, "rk3_n64_improvement_x": 41.62, "runs_verified": 512, "tamper_rejected": "8/8", "verdict": "PASS"}
